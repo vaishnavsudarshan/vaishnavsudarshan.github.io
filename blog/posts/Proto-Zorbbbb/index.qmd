@@ -3,7 +3,7 @@ title: "Proto-Zorbbbb"
 author: "Vaishnav Sudarshan"
 date: "2026-8-18"
 categories:  [Conlangs, Linguistics]
-tags: [Cryptography, Earth Science]
+tags: [Engineering, Earth Science]
 image: "example_script.png"
 abstract: My showcase for Proto-Zorbbbb, the ancestor of Zorbbbb. Please don't try to speak it, because each verb has almost nine trillion forms, the number system is based on prime numbers rather than the powers of a base, you must have perfect pitch, and your mouth must be capable of manipulating 4D space. 
 ---
@@ -604,7 +604,7 @@ This algorithm is quite similar to how you'd encode a number in binary with a un
 
 $n = \sum\limits_{i=0}^{k} C_i X_i$, where $C_i \in \{0, 1\}$ and $k$ is the number such that $X_k \leq n$ but $X_{k+1} > n$. 
 
-The only difference is that $X_i = 2^i$ for a binary system, but it's the $i^\text{th}$ prime number in the Proto-Zorbbbbistani system. 
+The only difference is that $X_i = 2^i$ for a binary system, but it's the $i^\text{th}$ prime number in the Proto-Zorbbbbistani system. And it's backward.
 
 How did this system originate? Humans use base 5, 10, or 20 to count using either their fingers on one hand, their fingers on both hands, or their fingers on both hands and their toes on both feet. Computers, fundamentally working in "on"s and "off"s, use base 2 or base 16. 
 

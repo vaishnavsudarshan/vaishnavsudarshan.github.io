@@ -50,8 +50,8 @@ These nitrogenous bases are called nucleotides. Long sequences of nucleotides cr
 
 We can write a DNA sequence as a string of letters, like this:
 
-5' A T G C G T A A C G 3'
-3' T A C G C A T T G C 5'
+$5' A T G C G T A A C G 3'$
+$3' T A C G C A T T G C 5'$
 
 The 3' and 5' are the direction of the strands, specifically which carbon is on either end (the 3' is attached to a hydroxyl group, while the 5' is attached to a phosphate group). Just know that if one strand is 5' to 3', the other strand is 3' to 5'.
 
@@ -105,7 +105,7 @@ $5' \ \ \ [U \ U \ C] \ \ [U \ G \ C] \ \ [G \ A \ A] \ \ C \ \ \ 3'$
 
 $\text{Phe} \ \ \text{Cyc} \ \ \text{Glu} \ \ \text{???}$
 
-Ouch! Now, unless there's a lucky coincidence where the rest was just a string of "AAAAAAAAAAAA" (nah, that's an extreme example; it's a lot easier to be lucky for a single amino acid), the ribosome will make the wrong amino acid most of the time from now on, and the rest of the protein is cooked. 
+Ouch! Now, unless there's a lucky coincidence where the rest was just a string of "AAAAAAAAAAAA", and it was an "A" that was added right before that (nah, that's an extreme example; it's a lot easier to be lucky for a single amino acid), the ribosome will make the wrong amino acid most of the time from now on, and the rest of the protein is cooked. 
 
 There are other types of mutations that are a bit bigger and don't just involve a single nucleotide. This includes repeating a section of the sequence, swapping a section, or reversing a section (duplication, translocation, or inversion, respectively). You can also have insertion and deletion of entire sections, rather than individual nucleotides. 
 
@@ -131,7 +131,9 @@ Do you see the similarities with languages? When one generation give their langu
 
 As for families, biologists believe all life on Earth has a common ancestor. This would make the first cell on Earth analogous to the proto-language of a single family. Other language families would be more like alien life forms that evolved independently. 
 
-You can even use the comparative method to reconstruct common ancestor DNA. For example, if you take a sequence of human nucleotides and a sequence of chimpanzee nucleotides, you can align the DNA (remember that insertions and deletions will cause gaps when you align them), and knowing what mutations likely happened can allow you to reconstruct the proteins of the most recent common ancestor. 
+You can even use the comparative method to reconstruct common ancestor DNA. For example, if you take a sequence of human nucleotides and a sequence of chimpanzee nucleotides, you can align the DNA (remember that insertions and deletions will cause gaps when you align them), and knowing what mutations likely happened can allow you to reconstruct the proteins of the most recent common ancestor. And just as more similar languages are likely more closely related to each other, so are more similar species (unless there was a coincidence, but then some basic properties would still be different). 
+
+Species are also a little hard to define, just like languages. It's not a simple binary whether something is a member of a certain species or not. 
 
 # Conclusion
 

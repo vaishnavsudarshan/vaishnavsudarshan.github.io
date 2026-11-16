@@ -10,7 +10,280 @@
 <atom:link href="https://vaishnavs.net/index.xml" rel="self" type="application/rss+xml"/>
 <description>Vaishnav Sudarshan&#39;s blog on linguistics, math, computer science and natural language processing</description>
 <generator>quarto-1.7.32</generator>
-<lastBuildDate>Mon, 12 Oct 2026 07:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 15 Nov 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>The Size of Infinity</title>
+  <dc:creator>Vaishnav Sudarshan</dc:creator>
+  <link>https://vaishnavs.net/posts/Size-Of-Infinity/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="introuction" class="level1">
+<h1>Introuction</h1>
+<p>Imagine an 8 year old saying “I have infinite aura!”</p>
+<p>And their friend replies “Oh yeah? Well I have infinity plus one aura!”</p>
+<p>One of the parents says, “You can’t do that! Infinity is not a number!”</p>
+<p>I bet you’ve probably seen something like this before. It does beg the question though - how big is infinity? Well, infinite, right? But you might have heard people say “some infinities are bigger than others”.</p>
+<p>Hearing this from TikTok, people wrongly apply it to everything. They might say, “there are twice as many positive integers overall as there are even positive integers”, or “the number of nonnegative integers is one more than the number of positive integers”, or “there are wayyyy more complex numbers than real numbers”. This sounds about right, but it’s actually not.</p>
+</section>
+<section id="cardinality" class="level1">
+<h1>Cardinality</h1>
+<p>To understand why these seemingly intuitive claims are actually wrong, we first need to make a very obvious distinction with numbers - cardinality vs ordinality. Ordinality is the position of a number. Infinity is ordinal if you take a limit as x approaches infinity of something. Cardinality is the number of elements in a set (a collection of distinguished objects where order doesn’t matter). Languages distinguish this naturally - “third place” means the person who got that award was behind two people in a race, while “three dogs” means we’re counting a set of dogs with three elements. When we talk about sizes as in number of elements, that’s cardinality.</p>
+</section>
+<section id="bijections" class="level1">
+<h1>Bijections</h1>
+<p>There can also be mappings between two sets. A one-to-one correspondence, or bijective function (bijection), is a mapping that is both injective and surjective. Injectivity means no two elements in the first set map to the same element in the second set. Surjectivity means every element in the second set is mapped to by at least one element in the first set.</p>
+<p>A function being injective guarantees that the first set has at most the same cardinality as the second. If the first set had more elements, then from the pigeonhole principle, at least two elements of the first set would map to the same element of the second set.</p>
+<p>A function being surjective guarantees that the first has at least the same cardinality.</p>
+<p>This means if a function is both injective and surjective, the two sets have the same cardinality. So, if you can find a bijective function mapping the two sets, their sizes are equal.</p>
+</section>
+<section id="finite-examples" class="level1">
+<h1>Finite Examples</h1>
+<p>There are some trivial examples of bijections, such as Morse Code - each letter of the alphabet is mapped to a unique sequence of dots and dashes. Make sure to have pauses when the code is being expressed though, otherwise there may be multiple parses, and then it won’t be bijective. Another example is the IPA for phonemic transcription, as each phoneme (an abstract mental category - learn about it in <a href="https://vaishnavs.net/posts/Phonology/">my phonology blog post</a>) is mapped to exactly one unique glyph.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="morse_code.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="This is the Morse Code chart"><img src="https://vaishnavs.net/posts/Size-Of-Infinity/morse_code.png" class="img-fluid figure-img" alt="This is the Morse Code chart"></a></p>
+<figcaption>This is the Morse Code chart</figcaption>
+</figure>
+</div>
+<p>The thing about Morse Code, if it’s not immediately obvious, is that it’s only bijective if you actually keep divisions between each character’s encoding. Otherwise, two dots and one dash could either be “u” or “it” or “eet”.</p>
+<p>There are some less trivial examples, too, with lots of applications in math problems. Consider starting at the point <img src="https://latex.codecogs.com/png.latex?(0,%200,%200)">, and you want to end at the point <img src="https://latex.codecogs.com/png.latex?(x,%20y,%20z)">, for <img src="https://latex.codecogs.com/png.latex?x,%20y,%20z%20%5Cin%20%5Cmathbb%7BN%7D">, where you can only take one step up, front, and right each move. Then the number of paths, assuming no other constraints, would be <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B(x+y+z)!%7D%7Bx!y!z!%7D">. But this is the same as the number of rearrangements of a word with <img src="https://latex.codecogs.com/png.latex?x"> instances of “<img src="https://latex.codecogs.com/png.latex?A">”, <img src="https://latex.codecogs.com/png.latex?y"> instances of “<img src="https://latex.codecogs.com/png.latex?B">”, and <img src="https://latex.codecogs.com/png.latex?z"> instances of “<img src="https://latex.codecogs.com/png.latex?C">”. Turns out, if we record each step, writing <img src="https://latex.codecogs.com/png.latex?A"> for a move right, <img src="https://latex.codecogs.com/png.latex?B"> for a move front, and <img src="https://latex.codecogs.com/png.latex?C"> for a move up, it’s the exact same problem! And that encoding we just did was a bijective one.</p>
+<p>These are all finite sets with the same size. Now is the moment we’re waiting for - seeing which infinities are actually bigger than other infinities.</p>
+</section>
+<section id="countable-infinity" class="level1">
+<h1>Countable Infinity</h1>
+<p>Even though infinity is not a number, we can still give the symbol <img src="https://latex.codecogs.com/png.latex?%5Caleph_0"> to represent the number of positive integers. This is also called countable infinity, because you could in theory count “<img src="https://latex.codecogs.com/png.latex?1,%202,%203,%20%5Cdots">” forever if you were immortal.</p>
+<p>The number of nonnegative integers is also <img src="https://latex.codecogs.com/png.latex?%5Caleph_0">. The trick is to not see the set as just the positive integers with a <img src="https://latex.codecogs.com/png.latex?0"> tacked on at the end. Instead, we start at <img src="https://latex.codecogs.com/png.latex?0">, and go, “<img src="https://latex.codecogs.com/png.latex?0,%201,%202,%203,%20%5Cdots">” forever. A bijective function that can map these two sets is <img src="https://latex.codecogs.com/png.latex?f(x)%20=%20x-1">.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th><img src="https://latex.codecogs.com/png.latex?1"></th>
+<th><img src="https://latex.codecogs.com/png.latex?2"></th>
+<th><img src="https://latex.codecogs.com/png.latex?3"></th>
+<th><img src="https://latex.codecogs.com/png.latex?%5Cdots"></th>
+<th><img src="https://latex.codecogs.com/png.latex?x"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><img src="https://latex.codecogs.com/png.latex?0"></td>
+<td><img src="https://latex.codecogs.com/png.latex?1"></td>
+<td><img src="https://latex.codecogs.com/png.latex?2"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cdots"></td>
+<td><img src="https://latex.codecogs.com/png.latex?x-1"></td>
+</tr>
+</tbody>
+</table>
+<p>But how in the world can the number of even positive integers be the same as the number of positive integers overall? If you list “<img src="https://latex.codecogs.com/png.latex?1,%202,%203,%204,%205,%206,%20%5Cdots">” and “<img src="https://latex.codecogs.com/png.latex?2,%204,%206,%20%5Cdots">”, you’re not just removing one number but infinitely many numbers! However, try doubling all the positive integers and you’ll get the set of even positive integers, and <img src="https://latex.codecogs.com/png.latex?f(x)%20=%202x"> is bijective! You can just count it forever like normal.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th><img src="https://latex.codecogs.com/png.latex?1"></th>
+<th><img src="https://latex.codecogs.com/png.latex?2"></th>
+<th><img src="https://latex.codecogs.com/png.latex?3"></th>
+<th><img src="https://latex.codecogs.com/png.latex?%5Cdots"></th>
+<th><img src="https://latex.codecogs.com/png.latex?x"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><img src="https://latex.codecogs.com/png.latex?2"></td>
+<td><img src="https://latex.codecogs.com/png.latex?4"></td>
+<td><img src="https://latex.codecogs.com/png.latex?6"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cdots"></td>
+<td><img src="https://latex.codecogs.com/png.latex?2x"></td>
+</tr>
+</tbody>
+</table>
+<p>The number of integers is the same as the number of positive integers. Now’s a good time to make it clear that a set’s cardinality is <img src="https://latex.codecogs.com/png.latex?%5Caleph_0"> if you can index each element without missing or repeating anything - the bijection is between the object and the index. In this case, we can list out, “<img src="https://latex.codecogs.com/png.latex?0,%201,%20-1,%202,%20-2,%20%5Cdots">” and everything will be accounted for - no need to put infinitely more numbers before the set of nonnegative integers.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th><img src="https://latex.codecogs.com/png.latex?1"></th>
+<th><img src="https://latex.codecogs.com/png.latex?2"></th>
+<th><img src="https://latex.codecogs.com/png.latex?3"></th>
+<th><img src="https://latex.codecogs.com/png.latex?4"></th>
+<th><img src="https://latex.codecogs.com/png.latex?5"></th>
+<th><img src="https://latex.codecogs.com/png.latex?%5Cdots"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><img src="https://latex.codecogs.com/png.latex?0"></td>
+<td><img src="https://latex.codecogs.com/png.latex?1"></td>
+<td><img src="https://latex.codecogs.com/png.latex?-1"></td>
+<td><img src="https://latex.codecogs.com/png.latex?2"></td>
+<td><img src="https://latex.codecogs.com/png.latex?-2"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cdots"></td>
+</tr>
+</tbody>
+</table>
+<p>We can also list out the rational numbers.</p>
+<p>Basically, we first write the rational numbers in a grid, where the numerator and denominator are both positive integers (yes, technically rational numbers include negative numbers too, but once we show that we can list out the rational numbers, we can then use the same alternating technique shown in the previous example to account for negative numbers).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 22%">
+<col style="width: 22%">
+<col style="width: 22%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B1%7D%7B1%7D"></th>
+<th><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B1%7D%7B2%7D"></th>
+<th><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B1%7D%7B3%7D"></th>
+<th><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B1%7D%7B4%7D"></th>
+<th><img src="https://latex.codecogs.com/png.latex?%5Cdots"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B2%7D%7B1%7D"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B2%7D%7B2%7D"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B2%7D%7B3%7D"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B2%7D%7B4%7D"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cdots"></td>
+</tr>
+<tr class="even">
+<td><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B3%7D%7B1%7D"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B3%7D%7B2%7D"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B3%7D%7B3%7D"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B3%7D%7B4%7D"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cdots"></td>
+</tr>
+<tr class="odd">
+<td><img src="https://latex.codecogs.com/png.latex?%5Cvdots"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cvdots"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cvdots"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cvdots"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cddots"></td>
+</tr>
+</tbody>
+</table>
+<p>Then we can zig-zag through the grid. So, we’d go <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B1%7D%7B1%7D,%20%5Cfrac%7B2,%201%7D,%20%5Cfrac%7B1%7D%7B2%7D,%20%5Cfrac%7B1%7D%7B3%7D,%20%5Cfrac%7B2%7D%7B2%7D">, and so on. However, did you notice what went wrong? We repeated some numbers, as <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B1%7D%7B1%7D"> is the same as <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B2%7D%7B2%7D">. The fix is simple. Just skip them! And it’s perfectly valid too - we still end up being able to list out every rational number. So instead of going from <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B1%7D%7B3%7D"> to <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B2%7D%7B2%7D">, we go straight to <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B3%7D%7B1%7D">. Thus, the rationals are countable.</p>
+</section>
+<section id="uncountable-infinity" class="level1">
+<h1>Uncountable Infinity</h1>
+<p>It only makes sense that reals would also be countable… right? However, Cantor showed that this leads to a contradiction. (Show here)</p>
+<p>Suppose you could actually list out every real number between 0 and 1. Then it might look like this:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td><img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7B1.%7D"></td>
+<td><img src="https://latex.codecogs.com/png.latex?0."></td>
+<td><img src="https://latex.codecogs.com/png.latex?1"></td>
+<td><img src="https://latex.codecogs.com/png.latex?6"></td>
+<td><img src="https://latex.codecogs.com/png.latex?2"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cdots"></td>
+</tr>
+<tr class="even">
+<td><img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7B2.%7D"></td>
+<td><img src="https://latex.codecogs.com/png.latex?0."></td>
+<td><img src="https://latex.codecogs.com/png.latex?7"></td>
+<td><img src="https://latex.codecogs.com/png.latex?1"></td>
+<td><img src="https://latex.codecogs.com/png.latex?8"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cdots"></td>
+</tr>
+<tr class="odd">
+<td><img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7B3.%7D"></td>
+<td><img src="https://latex.codecogs.com/png.latex?0."></td>
+<td><img src="https://latex.codecogs.com/png.latex?3"></td>
+<td><img src="https://latex.codecogs.com/png.latex?1"></td>
+<td><img src="https://latex.codecogs.com/png.latex?5"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cdots"></td>
+</tr>
+<tr class="even">
+<td><img src="https://latex.codecogs.com/png.latex?%5Cvdots"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cvdots"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cvdots"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cvdots"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cvdots"></td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cddots"></td>
+</tr>
+</tbody>
+</table>
+<p>Looks fine, right? We can just put another random real number between <img src="https://latex.codecogs.com/png.latex?0"> and <img src="https://latex.codecogs.com/png.latex?1"> each time! But look what happens now if we construct a new number.</p>
+<p>The first digit will be one more than the first digit of the first number, the second digit will be one more than the second digit of the second number, and so on. (It doesn’t actually matter if it’s actually one more, as long as they’re all different; for the purposes of this example, the convention is that <img src="https://latex.codecogs.com/png.latex?9"> goes to <img src="https://latex.codecogs.com/png.latex?0">). So, using the table above, it would look like <img src="https://latex.codecogs.com/png.latex?0.226%5Cdots">. It’s not in the list, because it differs from the first number, and the second, and the third, and so on, by at least one digit! Since this is a contradiction, it must be that the real numbers are uncountable, with a greater cardinality than the <img src="https://latex.codecogs.com/png.latex?%5Caleph_0">, because even if you list them out, not all of them will fit. We call this uncountable infinity.</p>
+<section id="cardinality-of-uncountable-infinity" class="level2">
+<h2 class="anchored" data-anchor-id="cardinality-of-uncountable-infinity">Cardinality of Uncountable Infinity</h2>
+<p>A bit more research would tell you that the cardinality of the reals is <img src="https://latex.codecogs.com/png.latex?2%5E%7B%5Caleph_0%7D">. When I first learned this, I immediately thought of the number of subsets of integers. Remember that for finite sets of cardinality <img src="https://latex.codecogs.com/png.latex?n">, the number of subsets is <img src="https://latex.codecogs.com/png.latex?2%5En">.</p>
+<details>
+<summary>
+Proof of the <img src="https://latex.codecogs.com/png.latex?2%5En"> thing, if you didn’t know already
+</summary>
+<p>There’s a few ways to think of this. The most straightforward is to go through each element in the set. It’s either in the subset, or it’s not, so there’s two choices. Each element’s choice is independent of the others. Hence the total number of <img src="https://latex.codecogs.com/png.latex?2%5En">.</p>
+<p>Another way is to think of it is to do casework on the size of the subset. For a subset of size <img src="https://latex.codecogs.com/png.latex?0">, there’s <img src="https://latex.codecogs.com/png.latex?%5Cbinom%7Bn%7D%7B0%7D"> ways to do this. For <img src="https://latex.codecogs.com/png.latex?1">, it’s <img src="https://latex.codecogs.com/png.latex?%5Cbinom%7Bn%7D%7B1%7D">. For <img src="https://latex.codecogs.com/png.latex?67">, provided that <img src="https://latex.codecogs.com/png.latex?n%20%5Cgeq%2067">, it’s <img src="https://latex.codecogs.com/png.latex?%5Cbinom%7Bn%7D%7B67%7D">. Adding all the cases, we get <img src="https://latex.codecogs.com/png.latex?%5Csum%5Climits_%7Bk=0%7D%5En%20%5Cbinom%7Bn%7D%7Bk%7D">. This looks a lot like the binomial theorem, where <img src="https://latex.codecogs.com/png.latex?(a+b)%5En%20=%20%5Csum%5Climits_%7Bk=0%7D%5En%20a%5Ek%20b%5E%7Bn-k%7D%20%5Cbinom%7Bn%7D%7Bk%7D">. In this case, <img src="https://latex.codecogs.com/png.latex?a%20=%20b%20=%201">, so it’s <img src="https://latex.codecogs.com/png.latex?(1+1)%5En%20=%202%5En">.</p>
+<p>Yet another way is to use induction. For the base case of <img src="https://latex.codecogs.com/png.latex?n=1">, there’s two options - the element is in the subset, or not. Assuming the number of subsets of a set of size <img src="https://latex.codecogs.com/png.latex?k"> is <img src="https://latex.codecogs.com/png.latex?2%5Ek">, we can look at <img src="https://latex.codecogs.com/png.latex?k+1"> now. Either the <img src="https://latex.codecogs.com/png.latex?k+1"> th element is in the subset, or it isn’t. So, for each of the <img src="https://latex.codecogs.com/png.latex?2%5Ek"> subsets, this doubles from the two cases, yielding <img src="https://latex.codecogs.com/png.latex?2%5E%7Bk+1%7D">. Yay, induction did its inductioning!</p>
+<p>There’s a gazillion other ways to prove this, but fall into that rabbit hole in your own time.</p>
+</details>
+<p>Well, alright. First, let’s convert every real number from base <img src="https://latex.codecogs.com/png.latex?10"> to binary. We know it must be bijective, because ultimately, both are just symbolic representations of the same thing, which is a point in space between <img src="https://latex.codecogs.com/png.latex?0"> and <img src="https://latex.codecogs.com/png.latex?1">. Yeah, that’s very unrigorous, but we can just assume it’s been proven before, because that’s not the point.</p>
+<p>So every real number between <img src="https://latex.codecogs.com/png.latex?0"> and <img src="https://latex.codecogs.com/png.latex?1"> can just be represented as a sequence of <img src="https://latex.codecogs.com/png.latex?0">’s and <img src="https://latex.codecogs.com/png.latex?1">’s, preceded by a <img src="https://latex.codecogs.com/png.latex?0"> and a decimal point. However, since all the real numbers have the same <img src="https://latex.codecogs.com/png.latex?0"> and a decimal point, we can just ignore that, as another bijective operation would be to get rid of that.</p>
+<p>A bijective encoding of this sequence would be to index it. <img src="https://latex.codecogs.com/png.latex?0,%201,%201,%200,%201,%201,%20%5Cdots"> could be encoded as <img src="https://latex.codecogs.com/png.latex?2,%203,%205,%206,%20%5Cdots">, because including an index means its corresponding digit is a <img src="https://latex.codecogs.com/png.latex?1">, while omitting it means it’s a <img src="https://latex.codecogs.com/png.latex?0">. Digit <img src="https://latex.codecogs.com/png.latex?1"> is <img src="https://latex.codecogs.com/png.latex?0">, digit <img src="https://latex.codecogs.com/png.latex?2"> is <img src="https://latex.codecogs.com/png.latex?1">, and so on. Since the meaning can be uniquely recovered both ways, it’s a bijection.</p>
+<p>Note that what we have is quite literally just a subset of integers. Because of stacking a bunch of bijective operations, we have a single bijection between the set of reals between <img src="https://latex.codecogs.com/png.latex?0"> and <img src="https://latex.codecogs.com/png.latex?1"> and the set of subsets of integers. The number of integers is <img src="https://latex.codecogs.com/png.latex?%5Caleph_0">, so the number of subsets of integers is <img src="https://latex.codecogs.com/png.latex?2%5E%7B%5Caleph_0%7D">, so the number of reals between <img src="https://latex.codecogs.com/png.latex?0"> and <img src="https://latex.codecogs.com/png.latex?1"> is this too.</p>
+</section>
+<section id="other-uncountable-infinities" class="level2">
+<h2 class="anchored" data-anchor-id="other-uncountable-infinities">Other uncountable infinities</h2>
+<p>But now we need to show that the number of reals between <img src="https://latex.codecogs.com/png.latex?0"> and <img src="https://latex.codecogs.com/png.latex?1"> is the same as the number of reals overall. First, note that <img src="https://latex.codecogs.com/png.latex?f(x)%20=%20%5Cpi%20x%20-%20%5Cfrac%7B%5Cpi%7D%7B2%7D"> is a bijection, because it’s just linear. This gets us the set of real numbers from <img src="https://latex.codecogs.com/png.latex?-%5Cfrac%7B%5Cpi%7D%7B2%7D"> to <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B%5Cpi%7D%7B2%7D">. Then, we use <img src="https://latex.codecogs.com/png.latex?g(x)%20=%20%5Ctan(x)"> to map this to the set of all real numbers, because <img src="https://latex.codecogs.com/png.latex?%5Ctan(x)"> is bijective for <img src="https://latex.codecogs.com/png.latex?-%5Cfrac%7B%5Cpi%7D%7B2%7D%20%3C%20x%20%3C%20%5Cfrac%7B%5Cpi%7D%7B2%7D">. In my opinion, these is the cleanest one, but there’s others you can do.</p>
+<p>If you thought we’re done, not quite yet. We still need to show that the complex numbers have a cardinality of <img src="https://latex.codecogs.com/png.latex?2%5E%7B%5Caleph_0%7D"> too. First of all, since any complex number <img src="https://latex.codecogs.com/png.latex?z"> can be written as <img src="https://latex.codecogs.com/png.latex?a+bi"> for <img src="https://latex.codecogs.com/png.latex?a,%20b%20%5Cin%20%5Cmathbb%7BR%7D">, this can be represented as an ordered pair of real numbers <img src="https://latex.codecogs.com/png.latex?(a,%20b)">. Since there are <img src="https://latex.codecogs.com/png.latex?2%5E%7B%5Caleph_0%7D"> possibilies for <img src="https://latex.codecogs.com/png.latex?a"> and <img src="https://latex.codecogs.com/png.latex?b"> each, we multiply them to find the number of possibilities for <img src="https://latex.codecogs.com/png.latex?(a,%20b)">, so that yields <img src="https://latex.codecogs.com/png.latex?2%5E%7B%5Caleph_0%20+%20%5Caleph_0%7D">. We know for sure that <img src="https://latex.codecogs.com/png.latex?%5Caleph_0%20+%20%5Caleph_0%20=%20%5Caleph_0">. This is because, for example, the number of integers is <img src="https://latex.codecogs.com/png.latex?%5Caleph_0">. So are the number of even and odd integers. To find the total number of integers, since odd and even integers are disjoint, we simply add their cardinalities, so we get <img src="https://latex.codecogs.com/png.latex?%5Caleph_0%20+%20%5Caleph_0%20=%20%5Caleph_0">, so <img src="https://latex.codecogs.com/png.latex?%7C%5Cmathbb%7BC%7D%7C%20=%202%5E%7B%5Caleph_0%7D%20=%20%7C%5Cmathbb%7BR%7D%7C">.</p>
+</section>
+</section>
+<section id="conclusion" class="level1">
+<h1>Conclusion</h1>
+<p>So now you are an expert on the intuition behind how we measure infinity! Since I’m almost finished with my linguistics articles, I’ll be shifting more towards math.</p>
+</section>
+<section id="further-information" class="level1">
+<h1>Further Information</h1>
+<ul>
+<li><p><a href="https://jamesrmeyer.com/infinite/cantors-original-1891-proof">This</a> is the original proof by Cantor. It’s based on infinite sequences rather than decimals, but basically the same idea.</p></li>
+<li><p><a href="https://www.quantamagazine.org/the-man-who-stole-infinity-20260225/">This</a> is a Quanta article about Cantor, going over both the math itself and the historical context.</p></li>
+<li><p>For the finite examples, I showed the pathwalking as word rearrangement trick. There are some other finite bijections that are very cool. One that I personally like is how a syntax tree can be encoded as brackets, and this encoding is bijective because you can recover the same information both ways. For example, both of these encode the same internal structure and labels of of “I ate my food on the table”, but I think you can take a wild guess on which one people prefer.</p></li>
+</ul>
+<p>S[NP[“I”]VP[VP[V[“ate”]NP[Det[“my”]N[“food”]]]PP[P[“on”]NP[Det[“the”]N[“table”]]]]]</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">graph TD
+S --&gt; NP
+S --&gt; VP
+NP --&gt; I
+VP --&gt; VP1["VP"]
+VP --&gt; PP
+VP1 --&gt; V
+VP1 --&gt; NP1["NP"]
+V --&gt; ate
+NP1 --&gt; Det
+NP1 --&gt; N
+Det --&gt; my
+N --&gt; food
+PP --&gt; P
+PP --&gt; NP2["NP"]
+P --&gt; on
+NP2 --&gt; Det1["Det"]
+Det1 --&gt; the
+NP2 --&gt; N2["N"]
+N2 --&gt; table
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>Math</category>
+  <guid>https://vaishnavs.net/posts/Size-Of-Infinity/</guid>
+  <pubDate>Sun, 15 Nov 2026 08:00:00 GMT</pubDate>
+  <media:content url="https://vaishnavs.net/posts/Size-Of-Infinity/morse_code.png" medium="image" type="image/png" height="140" width="144"/>
+</item>
 <item>
   <title>The Language of DNA</title>
   <dc:creator>Vaishnav Sudarshan</dc:creator>
@@ -62,7 +335,7 @@
 <p>These can be represented by the first letters of their names: A, C, G, T, and U.</p>
 <p>These nitrogenous bases are called nucleotides. Long sequences of nucleotides create nucleic acids.</p>
 <p>We can write a DNA sequence as a string of letters, like this:</p>
-<p>5’ A T G C G T A A C G 3’ 3’ T A C G C A T T G C 5’</p>
+<p><img src="https://latex.codecogs.com/png.latex?5'%20A%20T%20G%20C%20G%20T%20A%20A%20C%20G%203'"> <img src="https://latex.codecogs.com/png.latex?3'%20T%20A%20C%20G%20C%20A%20T%20T%20G%20C%205'"></p>
 <p>The 3’ and 5’ are the direction of the strands, specifically which carbon is on either end (the 3’ is attached to a hydroxyl group, while the 5’ is attached to a phosphate group). Just know that if one strand is 5’ to 3’, the other strand is 3’ to 5’.</p>
 <p>You probably know that A always pairs with T, and C with G. But wouldn’t this be redundant, since the other strand gives the same information? Well, this redundancy serves as an error-correcting mechanism - if one nucleotide goes missing, its corresponding base on the other strand can tell which nucleotide it was.</p>
 </section>
@@ -99,7 +372,7 @@
 <p><img src="https://latex.codecogs.com/png.latex?5'%20%5C%20%5C%20%5C%20U%20%5C%20U%20%5C%20C%20%5C%20U%20%5C%20G%20%5C%20A%20%5C%20G%20%5C%20A%20%5C%20A%20%5C%20C%20%5C%20%5C%20%5C%203'"></p>
 <p><img src="https://latex.codecogs.com/png.latex?5'%20%5C%20%5C%20%5C%20%5BU%20%5C%20U%20%5C%20C%5D%20%5C%20%5C%20%5BU%20%5C%20G%20%5C%20C%5D%20%5C%20%5C%20%5BG%20%5C%20A%20%5C%20A%5D%20%5C%20%5C%20C%20%5C%20%5C%20%5C%203'"></p>
 <p><img src="https://latex.codecogs.com/png.latex?%5Ctext%7BPhe%7D%20%5C%20%5C%20%5Ctext%7BCyc%7D%20%5C%20%5C%20%5Ctext%7BGlu%7D%20%5C%20%5C%20%5Ctext%7B???%7D"></p>
-<p>Ouch! Now, unless there’s a lucky coincidence where the rest was just a string of “AAAAAAAAAAAA” (nah, that’s an extreme example; it’s a lot easier to be lucky for a single amino acid), the ribosome will make the wrong amino acid most of the time from now on, and the rest of the protein is cooked.</p>
+<p>Ouch! Now, unless there’s a lucky coincidence where the rest was just a string of “AAAAAAAAAAAA”, and it was an “A” that was added right before that (nah, that’s an extreme example; it’s a lot easier to be lucky for a single amino acid), the ribosome will make the wrong amino acid most of the time from now on, and the rest of the protein is cooked.</p>
 <p>There are other types of mutations that are a bit bigger and don’t just involve a single nucleotide. This includes repeating a section of the sequence, swapping a section, or reversing a section (duplication, translocation, or inversion, respectively). You can also have insertion and deletion of entire sections, rather than individual nucleotides.</p>
 <p>But hold on! Did you notice that a lot of these mutations seem similar to sound changes? If you’ve read <a href="https://vaishnavs.net/posts/Historical-Linguistics-2/">Historical Linguistics</a>, you might recall insertion or deletion as well, which work exactly the same. Metathesis is like swapping sections (except more for single phonemes rather than entire sequences), and reduplication (not really a common sound change, since it occurs more in morphological processes than phonological ones, but just to extend the analogy) is like repetition.</p>
 <p>While this analogy might excite you, there is a major flaw. Mutations are random and usually happen once on specific words, while sound changes systematically apply to all words at once. However, apart from that, the changes themselves are very analogous.</p>
@@ -117,7 +390,8 @@
 <p>I think a better tie between the evolution of languages and life would be when we examine prokaryotes. Since bacteria and archaebacteria reproduce with binary fission, their “children” would be genetically identical to them, <em>except</em> for mutations. While some eukaryotes can reproduce with mitosis (a bit more complicated than binary fission but similar goal), another issue is that individuals can’t exchange genetic information with one another. Bacteria have plasmids, or bits of DNA outside of them, that can be transferred between each other using something called a pilus.</p>
 <p>Do you see the similarities with languages? When one generation give their language to the next generation, it’s theoretically identical, except for some changes analogous to mutations - but there’s no systematic process to recombine parts of languages. I guess maybe creoles, but it could be thought of as analogous to a pilus instead. That’s my next point. People’s languages influence each other all the time - not just someone’s English with the friends’ English, but even loanwords between languages that most people would agree are distinct. Creoles, in a way, are just a very extreme case of loanwords, since the substrate kind of borrows most of its lexicon from the other language.</p>
 <p>As for families, biologists believe all life on Earth has a common ancestor. This would make the first cell on Earth analogous to the proto-language of a single family. Other language families would be more like alien life forms that evolved independently.</p>
-<p>You can even use the comparative method to reconstruct common ancestor DNA. For example, if you take a sequence of human nucleotides and a sequence of chimpanzee nucleotides, you can align the DNA (remember that insertions and deletions will cause gaps when you align them), and knowing what mutations likely happened can allow you to reconstruct the proteins of the most recent common ancestor.</p>
+<p>You can even use the comparative method to reconstruct common ancestor DNA. For example, if you take a sequence of human nucleotides and a sequence of chimpanzee nucleotides, you can align the DNA (remember that insertions and deletions will cause gaps when you align them), and knowing what mutations likely happened can allow you to reconstruct the proteins of the most recent common ancestor. And just as more similar languages are likely more closely related to each other, so are more similar species (unless there was a coincidence, but then some basic properties would still be different).</p>
+<p>Species are also a little hard to define, just like languages. It’s not a simple binary whether something is a member of a certain species or not.</p>
 </section>
 </section>
 <section id="conclusion" class="level1">
@@ -2196,7 +2470,7 @@ font-weight: bold;
 font-style: inherit;">return</span> root_word</span></code></pre></div>
 <p>This algorithm is quite similar to how you’d encode a number in binary with a unique sum:</p>
 <p><img src="https://latex.codecogs.com/png.latex?n%20=%20%5Csum%5Climits_%7Bi=0%7D%5E%7Bk%7D%20C_i%20X_i">, where <img src="https://latex.codecogs.com/png.latex?C_i%20%5Cin%20%5C%7B0,%201%5C%7D"> and <img src="https://latex.codecogs.com/png.latex?k"> is the number such that <img src="https://latex.codecogs.com/png.latex?X_k%20%5Cleq%20n"> but <img src="https://latex.codecogs.com/png.latex?X_%7Bk+1%7D%20%3E%20n">.</p>
-<p>The only difference is that <img src="https://latex.codecogs.com/png.latex?X_i%20=%202%5Ei"> for a binary system, but it’s the <img src="https://latex.codecogs.com/png.latex?i%5E%5Ctext%7Bth%7D"> prime number in the Proto-Zorbbbbistani system.</p>
+<p>The only difference is that <img src="https://latex.codecogs.com/png.latex?X_i%20=%202%5Ei"> for a binary system, but it’s the <img src="https://latex.codecogs.com/png.latex?i%5E%5Ctext%7Bth%7D"> prime number in the Proto-Zorbbbbistani system. And it’s backward.</p>
 <p>How did this system originate? Humans use base 5, 10, or 20 to count using either their fingers on one hand, their fingers on both hands, or their fingers on both hands and their toes on both feet. Computers, fundamentally working in “on”s and “off”s, use base 2 or base 16.</p>
 <p>Proto-Zorbbbbistanis, however, were very greedy but in a weird way. At the annual national Zorbbbbistani meeting, there were <img src="https://latex.codecogs.com/png.latex?n"> candies to eat. The representatives of each territory had to take some of that candy and distribute it across their respective territory.</p>
 <p>There was national law (with a capital punishment for any violators) about how candies must be distributed with three parts:</p>
@@ -4596,52 +4870,6 @@ Cool fact to bore your friends with and be called a nerd!!!
   <guid>https://vaishnavs.net/posts/Phonology/</guid>
   <pubDate>Sun, 14 Sep 2025 07:00:00 GMT</pubDate>
   <media:content url="https://vaishnavs.net/posts/Phonology/french_phonology.png" medium="image" type="image/png" height="123" width="144"/>
-</item>
-<item>
-  <title>The IPA</title>
-  <dc:creator>Vaishnav Sudarshan</dc:creator>
-  <link>https://vaishnavs.net/posts/The-IPA/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="the-ipa" class="level1">
-<h1>The IPA</h1>
-<p>Before you learn how sounds are made, and how languages distinguish them, let’s see how 𝚗̶𝚎̶𝚛̶𝚍̶𝚜̶ linguists actually write them (since you are well accustomed to <a href="https://vaishnavs.net/posts/Writing-Systems/">writing systems</a>, right?). The <a href="https://en.wikipedia.org/wiki/International_Phonetic_Alphabet"><em>International Phonetic Alphabet</em></a> is a system where each letter is consistent and makes the same sound all the time, because they are defined using the specific terms we talked about in the Phonetics blog, like voiceless geminated bilabial trill (basically just horse noises). The IPA is kind of like the Periodic Table of linguistics.</p>
-</section>
-<section id="chill-ipa-characters" class="level1">
-<h1>Chill IPA Characters</h1>
-<p>Many letters are just like in English. For example, why don’t you take a random guess at how [p], [h], [v], [z], [m], [ɪ] and [t] are pronounced? Yes! They are pronounced like “p”, “h”, “v”, “z”, “m”, “ɪ” and “t”! BUT NOT LIKE “pea”, “aich”, “vee”, “zee”, “em”, “eye”, and “tea” - you need to hop off elementary school English if you said that.</p>
-</section>
-<section id="troll-ipa-characters" class="level1">
-<h1>Troll IPA Characters</h1>
-<p>However, there are some tricky ones too that are designed to deceive you. For example, what sounds do you think [j], [x], [ɑ], [r], [q], [c], and [ʔ] make? No, it is not “jay”, “eks”, “aey”, “ar”, “kyoo”, “see”, and “hmmm?”. Instead, they make the voiced palatal approximant, voiceless velar fricative, unrounded open back vowel, voiced alveolar trill, voiceless uvular stop, voiceless palatal stop, and the glottal stop (glottal stop doesn’t have a voiced version, because it’s just the break between “uh” and “oh” in “uh-oh”).</p>
-</section>
-<section id="greek-ipa-letters" class="level1">
-<h1>Greek IPA Letters</h1>
-<p>We’re not done. There’s even Greek letters, which somehow we can never evade, regardless of the subject. [ɸ], [θ], [ʎ], [ɤ], and [ʊ] are not phi, theta, lambda, gamma, and upside-down omega, but instead voiceless bilabial fricative, voiceless alveolar fricative, voiced palatal lateral approximant, back close-mid unrounded vowel, and then this random vowel that doesn’t know where it belongs. Phew. That torture is over. Or is it?</p>
-</section>
-<section id="diacritics-intro" class="level1">
-<h1>Diacritics Intro</h1>
-<p>We still have the diacritics to go over, but this time I won’t subject you to the pain of looking at every diacritic. Instead, I’ll just say that the diacritics can alter a sound to fit any of the variations for consonants and vowels I talked about earlier, such as nasality (so a nasalized [a] is [ã]), gemination (so a geminated [t] is [t:]), voicelessness (circle underneath), tone, and more.</p>
-</section>
-<section id="visualization" class="level1">
-<h1>Visualization</h1>
-<p>To see the visual representation of the IPA, and to actually listen to their sounds, click <a href="https://www.ipachart.com/"><em>here</em></a>.</p>
-</section>
-<section id="to-be-continued" class="level1">
-<h1>To Be Continued</h1>
-<p>Now, since having a bunch of fancy symbols is meaningless on its own, we need to learn how sounds actually <a href="https://vaishnavs.net/posts/Phonetics/">work</a> so that they have a purpose.</p>
-
-
-</section>
-
- ]]></description>
-  <category>Linguistics</category>
-  <guid>https://vaishnavs.net/posts/The-IPA/</guid>
-  <pubDate>Sun, 14 Sep 2025 07:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
