@@ -2,7 +2,8 @@
 title: "Syntax - Recursion, Constituent Units, and Trees"
 author: "Vaishnav Sudarshan"
 date: "2026-6-10"
-categories:  [Linguistics, CS]
+categories:  [Linguistics, Math]
+category1: [Computer Science]
 abstract: How are sentences actually formed in language? This post is answering the first part of this question.
 image: caca.png
 ---

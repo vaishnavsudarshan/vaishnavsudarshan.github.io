@@ -3,6 +3,7 @@ title: "Pikbasa"
 author: "Vaishnav Sudarshan"
 date: "2026-9-16"
 categories:  [Conlangs]
+category1: [Engineering]
 image: quadratic_song.png
 abstract: A language where a picture is quite literally a thousand words. 
 ---

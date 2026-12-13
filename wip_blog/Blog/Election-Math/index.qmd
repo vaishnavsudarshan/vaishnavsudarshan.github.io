@@ -1,7 +1,15 @@
 ---
 title: "Election Math"
 author: "Vaishnav Sudarshan"
-date: "2026-3-10"
-categories:  [Cool Math Stuff, Cool Politics Stuff, Cool Economics Stuff]
-abstract: How do certain phenomena occur in different types of elections, and how do people use their money wisely for this?
+date: "2026-3-17"
+categories:  [Math]
+tags: [Politics, Geography]
+category1: [Economics]
+abstract: What's the mathematically optimal way to be a corrupt politician and suppress the other party's representation? And why's it impossible for an election to be entirely fair? 
 ---
+
+# Introduction
+
+I know you're aspiring to be a corrupt politician. Sounds like such a fun and easy job! 
+
+However, the true appeal for this is that the math behind this stuff is really cool, not just because you get to be a bad person. 

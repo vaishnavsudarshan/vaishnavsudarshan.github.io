@@ -21,7 +21,7 @@ Hearing this from TikTok, people wrongly apply it to everything. They might say,
 
 # Cardinality
 
-To understand why these seemingly intuitive claims are actually wrong, we first need to make a very obvious distinction with numbers - cardinality vs ordinality. Ordinality is the position of a number. Infinity is ordinal if you take a limit as x approaches infinity of something. Cardinality is the number of elements in a set (a collection of distinguished objects where order doesn’t matter). Languages distinguish this naturally - “third place” means the person who got that award was behind two people in a race, while “three dogs” means we’re counting a set of dogs with three elements. When we talk about sizes as in number of elements, that’s cardinality. 
+To understand why these seemingly intuitive claims are actually wrong, we first need to make a very obvious distinction with numbers - cardinality vs ordinality. Ordinality is the position of a number. Infinity is ordinal if you take a limit as $x$ approaches infinity of something. Cardinality is the number of elements in a set (a collection of distinguished objects where order doesn’t matter). Languages distinguish this naturally - “third place” means the person who got that award was behind two people in a race, while “three dogs” means we’re counting a set of dogs with three elements. When we talk about sizes as in number of elements, that’s cardinality. 
 
 # Bijections
 
@@ -78,11 +78,11 @@ Basically, we first write the rational numbers in a grid, where the numerator an
 | $\vdots$     | $\vdots$      | $\vdots$      | $\vdots$      | $\ddots$|
 
 
-Then we can zig-zag through the grid. So, we'd go $\frac{1}{1}, \frac{2, 1}, \frac{1}{2}, \frac{1}{3}, \frac{2}{2}$, and so on. However, did you notice what went wrong? We repeated some numbers, as $\frac{1}{1}$ is the same as $\frac{2}{2}$. The fix is simple. Just skip them! And it's perfectly valid too - we still end up being able to list out every rational number. So instead of going from $\frac{1}{3}$ to $\frac{2}{2}$, we go straight to $\frac{3}{1}$. Thus, the rationals are countable. 
+Then we can zig-zag through the grid. So, we'd go $\frac{1}{1}, \frac{2}{1}, \frac{1}{2}, \frac{1}{3}, \frac{2}{2}$, and so on. However, did you notice what went wrong? We repeated some numbers, as $\frac{1}{1}$ is the same as $\frac{2}{2}$. The fix is simple. Just skip them! And it's perfectly valid too - we still end up being able to list out every rational number. So instead of going from $\frac{1}{3}$ to $\frac{2}{2}$, we go straight to $\frac{3}{1}$. Thus, the rationals are countable. 
 
 # Uncountable Infinity
 
-It only makes sense that reals would also be countable… right? However, Cantor showed that this leads to a contradiction. (Show here)
+It only makes sense that reals would also be countable… right? However, Cantor showed that this leads to a contradiction. 
 
 Suppose you could actually list out every real number between 0 and 1. Then it might look like this:
 
