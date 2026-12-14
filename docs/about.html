@@ -68,6 +68,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <script defer="" src="https://umami-production-36aa.up.railway.app/script.js" data-website-id="6558c60e-1ff1-49ad-bd30-bbf782d457c7"></script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -150,9 +179,9 @@ ul.task-list li input[type="checkbox"] {
 </header><main class="content" id="quarto-document-content">
 <p>Hello! My name is Vaishnav Sudarshan, a high schooler (class of 2029) at Basis Independent Bellevue (Washington State, USA, North America, Earth, Solar System, Milky Way, Virgo Supercluster, Universe, Multiverse???).</p>
 <p>The question of who I <em>am</em> (not specifically me, obviously) has been debated by philosophers for millenia and they still haven’t come to a consensus, so I’ll talk <em>about</em> me instead.</p>
-<p>My main interests are in math (CNAG for now, but this ranking is kinda unstable and subject to change), linguistics, and computer science (mostly since it’s deeply intertwined with the first two), and these may or may not combine with somewhat related fields like AI, biology, or physics. This is reflected in the subject matter of my blog posts. However, I occasionally might go off-topic if something random is really interesting, like food or philosophy.</p>
-<p>As for languages, I speak English and Tamil natively. I know a decent amount of French, and I have also dabbled / am dabbling in many other languages (that are more for analyzing linguistically to notice cool observations than actually aiming for proficiency), such as Hindi, Telugu, Chinese, Portuguese, Indonesian, Thai, and German.</p>
-<p>I guess I speak proficient Python and Java as well if that counts??? I do know the basics of a few other programming languages too, though (JavaScript, C++, Asymptote, and Lua for example), just not with nearly as much experience.</p>
+<p>My main interests are in math (CNAG for now, but this ranking is kinda unstable and subject to change), linguistics, and computer science (mostly since it’s deeply intertwined with the first two), and these may or may not combine with somewhat related fields like AI, physics, or biology. This is reflected in the subject matter of my blog posts. However, I occasionally might go off-topic if something random is really interesting.</p>
+<p>As for languages, I speak English and Tamil natively. I know a decent amount of French, and I learned basic Hindi and an almost negligible amount of Korean from Duolingo. I elicited basic Chinese from my friends through learning insults, and know a little Spanish because the US has more Spanish speakers than Spain so I see it everywhere. I am also notoriously bad at ASL because I tried to learn a bit but now I don’t even remember how to introduce myself.</p>
+<p>I guess I speak proficient Python and Java as well if that counts??? Also JavaScript, which I didn’t actually learn but rather figured out. Technically, <span class="math inline">\(\LaTeX\)</span> is a Turing-complete programming language so I guesss that too.</p>
 <p>I like stuff at the intersection of different fields, like applying math to linguistics or linguistics to biology.</p>
 <p>Here are some <a href="https://tinyurl.com/vaishnav-blog-stats">analytics</a> for my blog.</p>
 
