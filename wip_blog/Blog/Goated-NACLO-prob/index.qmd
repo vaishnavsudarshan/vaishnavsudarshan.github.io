@@ -1,0 +1,96 @@
+---
+title: "One of the coolest problems ever"
+author: "Vaishnav Sudarshan"
+date: "2026-12-13"
+categories:  [Linguistics]
+image: img.png
+abstract: This problem from 2025 NACLO Round 2 is one of the most interesting and unconventional problems I've done. It's not impossibly hard, but it's quite fun. 
+---
+
+# Introduction
+
+I recently solved a NACLO problem that I thought was quite cool. Unlike the usual problems where all you do is look at some sentences from a language and just decipher it with some translation exercises, this one (though it has some of that too) additionally takes you on a roller coaster throughout each part of the problem, and may break your brain a little. However, once you get the main intuition, the solution itself is not that hard, mainly processing it is. 
+
+The problem is [2025 problem 0, "I speak, therefore I am"](https://naclo.org/resources/problems/2025/N2025-O.pdf). Read through it carefully, then let's jump right into each part. 
+
+# O1
+
+This first part is easy, because you don't even need to look at the sentences in the languages themselves. It only requires English, and is no different from the basic logic puzzles you've likely been given in elementary school. 
+
+Patricia says she speaks Tuyuka. Speaking Tuyuka means her patrilect is Tuyuka, so the letter to the top-left of Patricia's node should be Y. That means $4$ is Y.
+
+Aldine says her mom speaks Kotiria. That is her matrilect, or the letter to her top-right. Thus, $1$ is K. 
+
+Agostinho says he doesn't understand Tariana. If he doesn't understand Tariana, then neither his patrilect nor his matrilect is Tariana. Since his matrilect and patrilect are $3$ and $1$ respectively, Tariana must be either $2$ or $4$. However, we know $4$ is Y, so $2$ is R. 
+
+From process of elimination, $3$ is T, as Tukano is the only one left. 
+
+# O2
+
+Now the difficulty ramps up a bit. It might seem like a daunting task to match each sentence on the right to the sentence on the left when we don't even know what language each sentence on the left is in! Or do we... 
+
+Yep, turns out classifying each sentence on the left into each language is the easy part! We already know what Tukano, Kotiria, and Tuyuka look like from the previous part. We also know that these languages are all related to each other, but Tariana is in an entirely different language family. 
+
+B and G are the two sentences that look wayyy different from the rest. The other sentences all start with a word starting with "y", like "yʉ" and "yɨ’î", which look to be cognates. B and G are also the two longest sentences. That means B and G are written in Tariana, because they appear to be from a different language family. Looking at the data from the previous part, we know that sentences in Kotiria start with "yʉ", regardless of whether the subject is "I" or contains "my". Also we know that sentences in Tukano start with "yɨ’î". So, A, D, and E are in Kotiria, while C and F are in Tukano.
+
+We can also classify the speakers into what language they speak now. Looking at the family tree, Kaly and Mayẽ speak Tariana, Cagüü̃cü and Lucas speak Tukano, and Elizabete, Fausto, and Elsa speak Kotiria. Remember, it's just whichever language is to the top-left of them. Also note that each of these sentences are written in the speaker's patrilect. This will be useful for the next part, but we don't need it right now. 
+
+Look at Emília's sentence in Kotiria - it talks about Tukano, and the only proper noun is Dahsea, so we can deduce that Dahsea means Tukano in Kotiria. Now consider sentence A, which is in Kotiria and contains Dahsea, meaning it talks about Tukano. The only two sentences that talk about Tukano are "I speak Tukano" and "my mom speaks Tukano". Since the speaker of sentence A is a Kotiria speaker, "I speak Tukano" is a contradiction, so it must mean "my mom speaks Tukano", or *vi*. 
+
+Next, let's look at sentence D, which is also in Kotiria. It literally contains the word Kotiria, so it must be about Kotiria. Since the speaker of this sentence speaks Kotiria, the sentence must be "I speak Kotiria", or *i*. The only other sentence about Kotiria is "my mom speaks Kotiria", which is a contradiction because someone's matrilect and patrilect can't be the same.
+
+Sentence E (the third one in Kotiria) looks tempting to match, because it literally contains "Tuyuka", so it must be either "I understand Tuyuka" or "my mom speaks Tuyuka". For a Kotiria speaker, these two sentences semantically mean the same thing in English. So, we must examine the language itself. Note that in the Kotiria sentences that we have seen the translations to so far (Agostinho's, Emília's, A, and D), only those that talk about a parent either contain the word "phukoro" or "phʉkoro". So, "phʉkoro" means "mom" (as "phukoro" means "dad"). Sentence E does NOT contain this word! That means the subject of the sentence is "I", so E means "I understand Tuyuka", or *iv*. 
+
+Let's look at sentence B, which is in Tariana. It contains the word "Talia". This most likely means "Tariana", because "r" and "l" getting mixed up across languages is pretty believable. If it's in Tariana and talking about Tariana, then it must mean "I speak Tariana", which is *ii*. 
+
+Note that sentence C (in Tukano) looks a lot like Aldine's sentence. The only difference is that sentence C swaps out "Akotí" for "Di’î". Thus, the sentence means "my mom speaks [some language]". The only remaining sentences of this form are "my mom speaks Kotiria" and "my mom speaks Tuyuka". However, "my mom speaks Kotiria" is what Aldine's sentence is, so it must be a different language than Kotiria! So, sentence C means "my mom speaks Tuyuka", or *vii*. 
+
+Now let's look at sentence F, the other one in Tukano. Thus one *cannot* mean "my mom speaks [some language]" because we already know the structure for that - it would just look like Aldine's sentence except the word for the language is swapped, which is not the case here. The only sentences that have not been taken are "I speak Tukano" and "my mom speaks Kotiria". Thus, F means "I speak Tukano", which is *iii*. 
+
+Finally, by process of elimination, sentence G, in Tariana, must mean "my mom speaks Kotiria", which is *v*. 
+
+# O3
+
+Phew! That was so much brainwork. It can't get any worse than this, can it? Oops, you just jinxed it. 
+
+Sentence A is in Kotiria and means "my mom speaks Tukano". The people who speak Kotiria are Elizabete, Fausto, and Elsa. Because they are siblings, Fausto and Elsa have the same mom, who speaks Tuyuka, according to the family tree. Thus, Elizabete said sentence A. 
+
+Sentence B is in Tariana and means "I speak Tariana". This doesn't quite help us figure out if it was Kaly or Mayẽ who said it, because they both speak Tariana. 
+
+However, let's look at sentence G, also in Tariana, meaning "my mom speaks Kotiria". Kaly's mom speaks Kotiria, while Mayẽ's mom doesn't. Thus, Kaly said sentence G. That also means that Mayẽ said sentence B.
+
+Next we look at sentence C, in Tukano, meaning "my mom speaks Tuyuka". Cagüü̃cü and Lucas both speak Tukano, but only Cagüü̃cü's mom speaks Tuyuka, while Lucas's mom speaks Kotiria. Thus, Cagüü̃cü said sentence C. That also means Lucas said sentence F, which is the only other sentence in Tukano. 
+
+The remaining people are Fausto and Elsa. This is where the information from this part will come in handy. María is allowed to say "yʉ Kotiriakoro hiha", but not Ricardo. Because they are twins and siblings (so they have the same age and parents), the only difference is their gender. So, if Ricardo is not allowed to say this sentence, that means it must be a female speaker who says this. That means Elsa said "yʉ Kotiriakoro hiha", which is sentence D. From process of elimination, Ricardo said sentence E. 
+
+# O4
+
+In the previous parts, we didn't have to pay that much attention to the language itself, apart from eliminating some sentence matches. Now we must actually decipher Kotiria (because Ricardo's patrilect is the same as his dad Fausto's, which is Kotiria). 
+
+From the previous part, we learned that for a female subject, the suffix to the language would have to be "-(a)koro", while it's just "-ro" for a male subject. Contrasting Agostinho's sentence and sentence E, we see that the affirmative suffix is "-ha", the negative suffix is "eraha", and "understand" is "thʉ'o". Now to get "does not speak", we take "speaks", which is "hiha", and replace the "ha" with "eraha" to get "hieraha". Remember from O2 that "my mom" is "yʉ phʉkoro". So, the full sentence is "yʉ phʉkoro Tuyukakoro hieraha". 
+
+# O5
+
+If Ricardo says "I do not understand Tuyuka" in Kotiria, that is the same as saying "my mom does not speak Kotiria". Note that we can use Agostinho's sentence "I do not understand Tariana" (which is also in Kotiria) as a template. That sentence is "yʉ Phaana thʉ’oeraha". Using sentence E, we know that Tuyuka in Kotiria is just Tuyuka, so "I do not understand Tuyuka" is "yʉ Tuyuka thʉ’oeraha". 
+
+Note that there is no suffix "-(a)koro" or "-ro" because "understand" doesn't require the language to have this suffix; sentences A and D are about speaking, and those are the only ones in Kotiria with "-(a)koro", while sentence E, Agostinho's sentence, and Emília's sentence (which are all about understanding) don't. 
+
+# O6
+
+If we look at all the marriages (except for Mateus and Sileia's because Sileia's matrilect is unknown for now), Agostinho's patrilect is Patricia's matrilect, and Cagüü̃cü's patrilect is Emília's matrilect. However, Mayẽ's patrilect is not Elizabete's matrilect, and this is the only marriage that is not ideal! That means the second condition for an ideal marriage is that the husband's patrilect is the same as the wife's matrilect.
+
+Fausto's spouse is female, so the person has to be a circle. Since Fausto's patrilect is Kotiria, his wife's matrilect is also Kotiria. Only option C satisfies these two conditions.
+
+Elsa's spouse is male, so the person has to be a triangle. Elsa's matrilect is Tuyuka, so her husband's patrilect is also Tuyuka. Only option B satisfies these two conditions. 
+
+Now we do this for Lucas, Aldine, and Kaly. Lucas's spouse must be a circle with a matrilect of Tukano, so his wife is E. Aldine's spouse must be a triangle with a patrilect of Kotiria, so her husband is A. From process of elimination, Kaly's wife is D. 
+
+# O7
+
+Mateus's patrilect must match Sileia's matrilect for the marriage to be ideal, so Sileia's matrilect is Kotiria. And with that, we are done with the problem!
+
+# Conclusion
+
+I hope that problem just blew your mind because of how unconventional it is. At least when I initially solved it on paper, I had to keep jumping between different aspects of the problem, like the sentence, the speaker, the language, the translation, the numbers, the words, and all that stuff. You have to do some actual linguistics when it comes to identifying the language of each sentence and some of the major words and grammar, like O2 and O4, but a lot of it is just like any other logic puzzle as well, like O1 and O6. 
+
+Upcoming, I will write about some linguistics problems that I wrote myself for a competition I ran with a friend, as well as more cool topics in math. 

@@ -10,7 +10,111 @@
 <atom:link href="https://vaishnavs.net/index.xml" rel="self" type="application/rss+xml"/>
 <description>Vaishnav Sudarshan&#39;s blog on linguistics, math, computer science and natural language processing</description>
 <generator>quarto-1.7.32</generator>
-<lastBuildDate>Sun, 15 Nov 2026 08:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>One of the coolest problems ever</title>
+  <dc:creator>Vaishnav Sudarshan</dc:creator>
+  <link>https://vaishnavs.net/posts/Goated-NACLO-prob/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="introduction" class="level1">
+<h1>Introduction</h1>
+<p>I recently solved a NACLO problem that I thought was quite cool. Unlike the usual problems where all you do is look at some sentences from a language and just decipher it with some translation exercises, this one (though it has some of that too) additionally takes you on a roller coaster throughout each part of the problem, and may break your brain a little. However, once you get the main intuition, the solution itself is not that hard, mainly processing it is.</p>
+<p>The problem is <a href="https://naclo.org/resources/problems/2025/N2025-O.pdf">2025 problem 0, “I speak, therefore I am”</a>. Read through it carefully, then let’s jump right into each part.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Click to expand / collapse full 4-page PDF
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<div class="embedpdf" data-src="N2025-O.pdf" data-renderer="pdfjs" data-height="850px"><a href="N2025-O.pdf" download="">Download PDF file.</a></div>
+</div>
+</div>
+</div>
+</section>
+<section id="o1" class="level1">
+<h1>O1</h1>
+<p>This very first part is easy, because you don’t even need to look at the sentences in the languages themselves. It only requires English, and is no different from the basic logic puzzles you’ve likely been given in elementary school.</p>
+<p>Patricia says she speaks Tuyuka. Speaking Tuyuka means her patrilect is Tuyuka, so the letter to the top-left of Patricia’s node should be Y. That means <img src="https://latex.codecogs.com/png.latex?4"> is Y.</p>
+<p>Aldine says her mom speaks Kotiria. That is her matrilect, or the letter to her top-right. Thus, <img src="https://latex.codecogs.com/png.latex?1"> is K.</p>
+<p>Agostinho says he doesn’t understand Tariana. If he doesn’t understand Tariana, then neither his patrilect nor his matrilect is Tariana. Since his matrilect and patrilect are <img src="https://latex.codecogs.com/png.latex?3"> and <img src="https://latex.codecogs.com/png.latex?1"> respectively, Tariana must be either <img src="https://latex.codecogs.com/png.latex?2"> or <img src="https://latex.codecogs.com/png.latex?4">. However, we know <img src="https://latex.codecogs.com/png.latex?4"> is Y, so <img src="https://latex.codecogs.com/png.latex?2"> is R.</p>
+<p>From process of elimination, <img src="https://latex.codecogs.com/png.latex?3"> is T, as Tukano is the only one left.</p>
+<p>The numbers never show up again, so I will provide an updated tree to make it easier for you to follow. When I initially solved this problem, I just had to keep looking at the original tree and then repeatedly finding what number corresponds to what language, but this was an unnecessary hassle.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="img1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="The updated tree with all the numbers filled in"><img src="https://vaishnavs.net/posts/Goated-NACLO-prob/img1.png" class="img-fluid figure-img" alt="The updated tree with all the numbers filled in"></a></p>
+<figcaption>The updated tree with all the numbers filled in</figcaption>
+</figure>
+</div>
+</section>
+<section id="o2" class="level1">
+<h1>O2</h1>
+<p>Now the difficulty ramps up a bit. It might seem like a daunting task to match each sentence on the right to the sentence on the left when we don’t even know what language each sentence on the left is in! Or do we…</p>
+<p>Yep, turns out classifying each sentence on the left into each language is the easy part! We already know what Tukano, Kotiria, and Tuyuka look like from the previous part. We also know that these languages are all related to each other, but Tariana is in an entirely different language family.</p>
+<p>B and G are the two sentences that look wayyy different from the rest. The other sentences all start with a word starting with “y”, like “yʉ” and “yɨ’î”, which look to be cognates. B and G are also the two longest sentences. That means B and G are written in Tariana, because they appear to be from a different language family. Looking at the data from the previous part, we know that sentences in Kotiria start with “yʉ”, regardless of whether the subject is “I” or contains “my”. Also we know that sentences in Tukano start with “yɨ’î”. So, A, D, and E are in Kotiria, while C and F are in Tukano.</p>
+<p>We can also classify the speakers into what language they speak now. Looking at the family tree, Kaly and Mayẽ speak Tariana, Cagüü̃cü and Lucas speak Tukano, and Elizabete, Fausto, and Elsa speak Kotiria. Remember, it’s just whichever language is to the top-left of them. Also note that each of these sentences are written in the speaker’s patrilect. This will be useful for the next part, but we don’t need it right now.</p>
+<p>Look at Emília’s sentence in Kotiria - it talks about Tukano, and the only proper noun is Dahsea, so we can deduce that Dahsea means Tukano in Kotiria. Now consider sentence A, which is in Kotiria and contains Dahsea, meaning it talks about Tukano. The only two sentences that talk about Tukano are “I speak Tukano” and “my mom speaks Tukano”. Since the speaker of sentence A is a Kotiria speaker, “I speak Tukano” is a contradiction, so it must mean “my mom speaks Tukano”, or <em>vi</em>.</p>
+<p>Next, let’s look at sentence D, which is also in Kotiria. It literally contains the word Kotiria, so it must be about Kotiria. Since the speaker of this sentence speaks Kotiria, the sentence must be “I speak Kotiria”, or <em>i</em>. The only other sentence about Kotiria is “my mom speaks Kotiria”, which is a contradiction because someone’s matrilect and patrilect can’t be the same.</p>
+<p>Sentence E (the third one in Kotiria) looks tempting to match, because it literally contains “Tuyuka”, so it must be either “I understand Tuyuka” or “my mom speaks Tuyuka”. For a Kotiria speaker, these two sentences semantically mean the same thing in English. So, we must examine the language itself. Note that in the Kotiria sentences that we have seen the translations to so far (Agostinho’s, Emília’s, A, and D), only those that talk about a parent either contain the word “phukoro” or “phʉkoro”. So, “phʉkoro” means “mom” (as “phukoro” means “dad”). Sentence E does NOT contain this word! That means the subject of the sentence is “I”, so E means “I understand Tuyuka”, or <em>iv</em>.</p>
+<p>Let’s look at sentence B, which is in Tariana. It contains the word “Talia”. This most likely means “Tariana”, because “r” and “l” getting mixed up across languages is pretty believable. If it’s in Tariana and talking about Tariana, then it must mean “I speak Tariana”, which is <em>ii</em>.</p>
+<p>Note that sentence C (in Tukano) looks a lot like Aldine’s sentence. The only difference is that sentence C swaps out “Akotí” for “Di’î”. Thus, the sentence means “my mom speaks [some language]”. The only remaining sentences of this form are “my mom speaks Kotiria” and “my mom speaks Tuyuka”. However, “my mom speaks Kotiria” is what Aldine’s sentence is, so it must be a different language than Kotiria! So, sentence C means “my mom speaks Tuyuka”, or <em>vii</em>.</p>
+<p>Now let’s look at sentence F, the other one in Tukano. Thus one <em>cannot</em> mean “my mom speaks [some language]” because we already know the structure for that - it would just look like Aldine’s sentence except the word for the language is swapped, which is not the case here. The only sentences that have not been taken are “I speak Tukano” and “my mom speaks Kotiria”. Thus, F means “I speak Tukano”, which is <em>iii</em>.</p>
+<p>Finally, by process of elimination, sentence G, in Tariana, must mean “my mom speaks Kotiria”, which is <em>v</em>.</p>
+</section>
+<section id="o3" class="level1">
+<h1>O3</h1>
+<p>Phew! That was so much brainwork. It can’t get any worse than this, can it? Oops, you just jinxed it.</p>
+<p>Sentence A is in Kotiria and means “my mom speaks Tukano”. The people who speak Kotiria are Elizabete, Fausto, and Elsa. Because they are siblings, Fausto and Elsa have the same mom, who speaks Tuyuka, according to the family tree. Thus, Elizabete said sentence A.</p>
+<p>Sentence B is in Tariana and means “I speak Tariana”. This doesn’t quite help us figure out if it was Kaly or Mayẽ who said it, because they both speak Tariana.</p>
+<p>However, let’s look at sentence G, also in Tariana, meaning “my mom speaks Kotiria”. Kaly’s mom speaks Kotiria, while Mayẽ’s mom doesn’t. Thus, Kaly said sentence G. That also means that Mayẽ said sentence B.</p>
+<p>Next we look at sentence C, in Tukano, meaning “my mom speaks Tuyuka”. Cagüü̃cü and Lucas both speak Tukano, but only Cagüü̃cü’s mom speaks Tuyuka, while Lucas’s mom speaks Kotiria. Thus, Cagüü̃cü said sentence C. That also means Lucas said sentence F, which is the only other sentence in Tukano.</p>
+<p>The remaining people are Fausto and Elsa. This is where the information from this part will come in handy. María is allowed to say “yʉ Kotiriakoro hiha”, but not Ricardo. Because they are twins and siblings (so they have the same age and parents), the only difference is their gender. So, if Ricardo is not allowed to say this sentence, that means it must be a female speaker who says this. That means Elsa said “yʉ Kotiriakoro hiha”, which is sentence D. From process of elimination, Ricardo said sentence E.</p>
+</section>
+<section id="o4" class="level1">
+<h1>O4</h1>
+<p>In the previous parts, we didn’t have to pay that much attention to the language itself, apart from eliminating some sentence matches. Now we must actually decipher Kotiria (because Ricardo’s patrilect is the same as his dad Fausto’s, which is Kotiria).</p>
+<p>From the previous part, we learned that for a female subject, the suffix to the language would have to be “-(a)koro”, while it’s just “-ro” for a male subject. Contrasting Agostinho’s sentence and sentence E, we see that the affirmative suffix is “-ha”, the negative suffix is “eraha”, and “understand” is “thʉ’o”. Now to get “does not speak”, we take “speaks”, which is “hiha”, and replace the “ha” with “eraha” to get “hieraha”. Remember from O2 that “my mom” is “yʉ phʉkoro”. So, the full sentence is “yʉ phʉkoro Tuyukakoro hieraha”.</p>
+</section>
+<section id="o5" class="level1">
+<h1>O5</h1>
+<p>If Ricardo says “I do not understand Tuyuka” in Kotiria, that is the same as saying “my mom does not speak Kotiria”. Note that we can use Agostinho’s sentence “I do not understand Tariana” (which is also in Kotiria) as a template. That sentence is “yʉ Phaana thʉ’oeraha”. Using sentence E, we know that Tuyuka in Kotiria is just Tuyuka, so “I do not understand Tuyuka” is “yʉ Tuyuka thʉ’oeraha”.</p>
+<p>Note that there is no suffix “-(a)koro” or “-ro” because “understand” doesn’t require the language to have this suffix; sentences A and D are about speaking, and those are the only ones in Kotiria with “-(a)koro”, while sentence E, Agostinho’s sentence, and Emília’s sentence (which are all about understanding) don’t.</p>
+</section>
+<section id="o6" class="level1">
+<h1>O6</h1>
+<p>If we look at all the marriages (except for Mateus and Sileia’s because Sileia’s matrilect is unknown for now), Agostinho’s patrilect is Patricia’s matrilect, and Cagüü̃cü’s patrilect is Emília’s matrilect. However, Mayẽ’s patrilect is not Elizabete’s matrilect, and this is the only marriage that is not ideal! That means the second condition for an ideal marriage is that the husband’s patrilect is the same as the wife’s matrilect.</p>
+<p>Fausto’s spouse is female, so the person has to be a circle. Since Fausto’s patrilect is Kotiria, his wife’s matrilect is also Kotiria. Only option C satisfies these two conditions.</p>
+<p>Elsa’s spouse is male, so the person has to be a triangle. Elsa’s matrilect is Tuyuka, so her husband’s patrilect is also Tuyuka. Only option B satisfies these two conditions.</p>
+<p>Now we do this for Lucas, Aldine, and Kaly. Lucas’s spouse must be a circle with a matrilect of Tukano, so his wife is E. Aldine’s spouse must be a triangle with a patrilect of Kotiria, so her husband is A. From process of elimination, Kaly’s wife is D.</p>
+</section>
+<section id="o7" class="level1">
+<h1>O7</h1>
+<p>Mateus’s patrilect must match Sileia’s matrilect for the marriage to be ideal, so Sileia’s matrilect is Kotiria. And with that, we are done with the problem!</p>
+</section>
+<section id="conclusion" class="level1">
+<h1>Conclusion</h1>
+<p>I hope that problem just blew your mind because of how unconventional it is. At least when I initially solved it on paper, I had to keep jumping between different aspects of the problem, like the sentence, the speaker, the language, the translation, the numbers, the words, and all that stuff. You have to do some actual linguistics when it comes to identifying the language of each sentence and some of the major words and grammar, like O2 and O4, but a lot of it is just like any other logic puzzle as well, like O1 and O6.</p>
+<p>Upcoming, I will write about some linguistics problems that I wrote myself for a competition I ran with a friend, as well as more cool topics in math.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>Linguistics</category>
+  <guid>https://vaishnavs.net/posts/Goated-NACLO-prob/</guid>
+  <pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate>
+  <media:content url="https://vaishnavs.net/posts/Goated-NACLO-prob/img.png" medium="image" type="image/png" height="92" width="144"/>
+</item>
 <item>
   <title>The Size of Infinity</title>
   <dc:creator>Vaishnav Sudarshan</dc:creator>
@@ -4774,100 +4878,6 @@ Cool fact to bore your friends with and be called a nerd!!!
   <category>Biology</category>
   <guid>https://vaishnavs.net/posts/Phonetics/</guid>
   <pubDate>Sun, 14 Sep 2025 07:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Phonology</title>
-  <dc:creator>Vaishnav Sudarshan</dc:creator>
-  <link>https://vaishnavs.net/posts/Phonology/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="the-ipa-review" class="level1">
-<h1>The IPA Review</h1>
-<p>The <a href="https://vaishnavs.net/posts/The%20IPA/"><em>International Phonetic Alphabet</em></a>, or the IPA, is how sounds are represented. Each letter is consistent and makes the same sound all the time, because they are defined using the specific terms we talked about in the Phonetics blog post. To fully understand how some of the examples in this post are pronounced, you might want to check out <a href="https://www.ipachart.com/">the IPA chart</a>.</p>
-<p>You may have noticed that throughout the last article I’ve used slashes and brackets to refer to sounds. That was not just something random I did because a monkey walked on my keyboard one time and then I stuck with it - this is actually the notation of referencing IPA sounds.</p>
-</section>
-<section id="the-difference-between-slashes-and-brackets" class="level1">
-<h1>The Difference Between Slashes and Brackets</h1>
-<p>Why did I use both [] and //? In short, [] is the actual scientific way of making as many distinctions as you want (phonetic transcription), so it doesn’t care about how specific languages perceive sounds. On the other hand, // is when you only care about the distinctions a specific language makes (phonemic transcription), so you’ll typically be less descriptive of how to pronounce that sound.</p>
-<p>For example, Tamil doesn’t distinguish between voiced and voiceless consonants, so you could phonemically write the word for monkey as /kuɾaŋku/, even though phonetically, people actually pronounce it as something like [kuɾaŋɡʊ]. However, it doesn’t matter which of those distinctions are used, between [ʊ] and [u] or [k] and [g], since they’re perceived as being the same sound for Tamil speakers.</p>
-</section>
-<section id="allophonic-variation" class="level1">
-<h1>Allophonic Variation</h1>
-<p>Phonemes can have different forms, so a single phoneme is more of a category. In the example for “monkey” in Tamil, the phoneme /k/ can mean [k] or [g] depending on the specific word. So, we’d say that the voicing of /k/ is NOT <em>phonemic</em> in Tamil - variations aren’t distinguished in meaning. [k] and [g] are considered <em>allophones</em> - different forms of the same phoneme.</p>
-<p>You can write allophones by describing when a certain phoneme varies in a certain environment. So, we get to use nerdy linguistics notation! For example, in Tamil, /k/ is pronounced as [g] after a nasal sound, so we can write /k/ → [g] / [ŋ]__. The underscore represents the position of this phoneme, and the slash indicates that the environment of this variation is about to come next.</p>
-<p>A more tangible example, if you’re in the 98.94% of people who don’t speak Tamil, of allophonic variation is aspiration in English. You might notice that the “tone” in “stone” and “tone” are pronounced differently. Sure enough, in the IPA (broad transcription since we only care about aspiration), the first consonant or consonant cluster is pronounced as [t] and [tʰ] respectively. This is because aspiration is allophonic. At the beginning of a word, before a vowel, stops are aspirated, but they aren’t aspirated after a fricative. So, you could write /t/ → [tʰ] / #_V. The hashtag indicates the start of a word, and V represents a vowel.</p>
-</section>
-<section id="intuition-for-phonemes" class="level1">
-<h1>Intuition for Phonemes</h1>
-<p>Does this whole idea of languages perceiving sounds feel kind of weird? It might be, because it is mainly subconscious, and also feels more like psychology than linguistics. However, let me show you why talking about phonemes is actually necessary.</p>
-<p>The concept of phonemes can be boiled down to distinguishing between sounds. From the phonetics blog, you might remember that that are a BUNCH of different features that can be present in sounds. There’s not just place and manner of articulation, but also voice, gemination, nasality, and more.</p>
-<p>Imagine that there was no such notion of distinguishing between those different features. Then, you would have a BUNCH of different sounds that all sound basically the same to you, based on every single combination of these features. Even if the features are just binary, which is the smallest amount of distinction in a feature, they would still grow exponentially, so 20 binary features would already give you over a million different sounds that you have to distinguish between. Theoretically, you could even have tiny, continuous distinctions, like the amount of time pronouncing a vowel. Then, you would have to deal with an infinite amount of different sounds. Therefore, all languages have a system of distinguishing sounds into phonemes.</p>
-</section>
-<section id="minimal-pairs" class="level1">
-<h1>Minimal Pairs</h1>
-<p>So, how do you know if a language distinguishes between two sounds? The main, most reliable way is to find minimal pairs. A minimal pair is two words that mean different things whose pronounciations differ by only one sound at the same, corresponding positions. For example, in English, “bag” and “back” ([bæg] and [bæk]) are a minimal pair, since they have different meanings and the only difference in their pronounciation is the [g] and [k], which means they are two different phonemes, /k/ and /g/. Typically, even one minimal pair suffices to show that two sounds are perceived as different phonemes, but more examples could help to provide further evidence.</p>
-</section>
-<section id="weird-example-of-telugu-with-sanskrit-loanwords" class="level1">
-<h1>Weird Example of Telugu with Sanskrit loanwords</h1>
-<p>Telugu is the most widely spoken Dravidian language. It has a lot of Sanskrit loanwords. In Sanskrit, [k], [g], [kʰ], and [gʰ] are all their own phonemes, but in native Dravidian vocabulary, they are allophones of the same phoneme /k/.</p>
-<p>As a result, there are two layers of phonology in Telugu. The vocabulary that is from before the Sanskrit loanwords contains no minimal pairs that distinguish across aspiration or voicing, while the Sanskrit loanwords do contain such minimal pairs.</p>
-<p>Fun fact: This is one reason why the Telugu script’s letters for voicing and aspiration are so much easier than Devanagari’s. Initially, the Telugu script only had one letter for all these sounds ( క ), like the Tamil ( க ). After borrowing the Sanskrit loanwords, they just added diacritics to that letter to represent those distinctions.</p>
-<p>As a bonus fun fact, the reason why representing those Sanskrit loanwords was so important is because a lot of them were words that represented concepts that weren’t present in Telugu before, like a lot of Hindu ideas, and written text typically was about religious topics, so it was important not to cause any misunderstandings.</p>
-</section>
-<section id="french-example-of-phonology" class="level1">
-<h1>French Example of Phonology</h1>
-<p>Each language has its phonology written, by placing the accurate symbols of all of its phonemes. For example, see the phonology of French. <a href="french_phonology.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="French phonology source"><img src="https://vaishnavs.net/posts/Phonology/french_phonology.png" class="img-fluid" alt="French phonology source"></a></p>
-</section>
-<section id="representation-of-features-as-vectors" class="level1">
-<h1>Representation of features as vectors</h1>
-<p>While you can describe the pronounciation of a phoneme using the IPA, a more helpful way is to describe that symbol with a vector of features, but only the features that are distinguished in a certain language. For example, in English, the phoneme /p/ might be represented as [+bilabial, +stop, -voice], while /b/ might be [+bilabial, +stop, +voice].</p>
-</section>
-<section id="example-in-korean-for-how-tones-might-develop" class="level1">
-<h1>Example in Korean for how tones might develop</h1>
-<p>Lots of times, losing distinguishing features causes ambiguity, and new features naturally arise to resolve that ambiguity. One can observe this happening in Korean. Korean has a three-way distinction between /k/, /kʰ/, and /k͈/ (plain, aspirated, and tense). However, the younger generations of Korean speakers nowadays have a hard time distinguishing between the plain and tense phonemes, so their pronounciations start merging, and this results in a lot of homophones, which may create confusion. Younger speakers have been observed to use differences in pitch to fill in this gap in information. Over time, this could lead to the development of tones in future dialects of Korean. This is very similar to how tones developed in most Chinese languages, since Old Chinese actually was not tonal and had consonant clusters instead that simplified and converged over time and created ambiguity. This phenomenon is called tonogenesis, and is also currently happening in Afrikaans, which is spoken about 12,500 kilometers away.</p>
-</section>
-<section id="weird-edge-cases" class="level1">
-<h1>Weird Edge Cases</h1>
-<p>Many phonological rules have strange edge cases that most people wouldn’t immediately think about. Here are some of them.</p>
-<section id="neutralization" class="level2">
-<h2 class="anchored" data-anchor-id="neutralization">Neutralization</h2>
-<p>What if there is a phoneme /A/ and a phoneme /B/, which both turn into the allophone [X] in a certain environment? This is called neutralization, where both phonemes’ pronounciations are indistinguishable sometimes.</p>
-<p>An example of this is in Korean, which distinguishes aspirated and unaspirated stops. However, at the end of a word, like American English, both of these become unreleased stops, which sound identical (because if you’re not even pronouncing a stop, you can’t pronounce it with an extra breath of air).</p>
-</section>
-<section id="vowel-harmony" class="level2">
-<h2 class="anchored" data-anchor-id="vowel-harmony">Vowel Harmony</h2>
-<p>Vowel harmony is a very cool property found in some languages.</p>
-<p>Basically, all vowels in a word must be made with the same frontness, and sometimes closedness or roundedness too. This is because if you have a wide range of vowels, the vowels might jump around everywhere in your mouth and cause it to do a bunch of gymnastics. To prevent this, some languages limit the physical range of vowels a certain word can have (or in the case of roundedness vowel harmony, the shape of your lips).</p>
-</section>
-<section id="example" class="level2">
-<h2 class="anchored" data-anchor-id="example">Example</h2>
-<p>For example, in Kazakh, the plural marker is either “-лаp” or “-лер” (/lar/ or /ler/) depending on if the root of the noun is front or back.</p>
-<p>“қала” (/qɑˈlɑ/), meaning “city”, uses back vowels, so “cities” is “қалалар”.</p>
-<p>However, “көл” (/kœl/), meaning “lake”, uses front vowels, so “lakes” is “көлдер”.</p>
-</section>
-</section>
-<section id="structure-of-syllables-and-phonotactics" class="level1">
-<h1>Structure of Syllables and Phonotactics</h1>
-<p>Each language has its own rule system for how certain phonemes can be placed together into words and syllables. Most syllables cross-linguistically have some sort of nucleus (typically a vowel, but sometimes some sonorant consonants), an optional onset (consonants before the nucleus), and an optional coda (any consonants after the nucleus). The combination of the nucleus and the coda is called the rhyme, which is why in poems, you would call rhyming words anything where the phonemes after the onset match.</p>
-<p>Languages can vary in how restrictive or permissive they are with their syllable structure, and this is called phonotactics. Phonotactics also determine how syllables may stack together in words. Hawaiian, for example, is very restrictive, since the most complicated syllable structure it allows is CV (consonant + vowel), while English is very permissive, since it allows syllables like CCCVCCCC, in the word “strengths” (/strɛŋkθs/).</p>
-<p>This is why some languages like Wifi Password Language (Polish) have a bunch of consonant clusters that English speakers find despicable; its most complex syllable is way, way, way longer than “strengths”. Meanwhile, Spanish’s phonotactics are pretty restrictive compared to English, which is why “student” is “estudiante” in Spanish; a consonant cluster may not begin a word, so they add a vowel at the beginning.</p>
-</section>
-<section id="conclusion" class="level1">
-<h1>Conclusion</h1>
-<p>Now we know how languages’ perceived sounds interact with each other, but how does meaning form? Stay tuned for morphology.</p>
-
-
-</section>
-
- ]]></description>
-  <category>Linguistics</category>
-  <guid>https://vaishnavs.net/posts/Phonology/</guid>
-  <pubDate>Sun, 14 Sep 2025 07:00:00 GMT</pubDate>
-  <media:content url="https://vaishnavs.net/posts/Phonology/french_phonology.png" medium="image" type="image/png" height="123" width="144"/>
 </item>
 </channel>
 </rss>
