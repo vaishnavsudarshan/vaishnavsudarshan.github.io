@@ -1,6 +1,6 @@
 
 ---
-title: "One of the coolest problems ever"
+title: "One of the coolest linguistics problems ever"
 author: "Vaishnav Sudarshan"
 date: "2026-12-13"
 categories:  [Linguistics]
@@ -15,7 +15,7 @@ resources:
 
 I recently solved a NACLO problem that I thought was quite cool. Unlike the usual problems where all you do is look at some sentences from a language and just decipher it with some translation exercises, this one (though it has some of that too) additionally takes you on a roller coaster throughout each part of the problem, and may break your brain a little. However, once you get the main intuition, the solution itself is not that hard, mainly processing it is. 
 
-The problem is [2025 problem 0, "I speak, therefore I am"](https://naclo.org/resources/problems/2025/N2025-O.pdf). Read through it carefully, then let's jump right into each part. 
+The problem is [2025 problem 0, "I speak, therefore I am"](https://naclo.org/resources/problems/2025/N2025-O.pdf) by Angela Hou. Read through it carefully, then let's jump right into each part. 
 
 ::: {.callout-note collapse="false"}
 ## Click to expand / collapse full 4-page PDF

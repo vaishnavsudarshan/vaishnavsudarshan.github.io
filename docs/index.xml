@@ -12,7 +12,7 @@
 <generator>quarto-1.7.32</generator>
 <lastBuildDate>Sun, 13 Dec 2026 08:00:00 GMT</lastBuildDate>
 <item>
-  <title>One of the coolest problems ever</title>
+  <title>One of the coolest linguistics problems ever</title>
   <dc:creator>Vaishnav Sudarshan</dc:creator>
   <link>https://vaishnavs.net/posts/Goated-NACLO-prob/</link>
   <description><![CDATA[ 
@@ -24,7 +24,7 @@
 <section id="introduction" class="level1">
 <h1>Introduction</h1>
 <p>I recently solved a NACLO problem that I thought was quite cool. Unlike the usual problems where all you do is look at some sentences from a language and just decipher it with some translation exercises, this one (though it has some of that too) additionally takes you on a roller coaster throughout each part of the problem, and may break your brain a little. However, once you get the main intuition, the solution itself is not that hard, mainly processing it is.</p>
-<p>The problem is <a href="https://naclo.org/resources/problems/2025/N2025-O.pdf">2025 problem 0, “I speak, therefore I am”</a>. Read through it carefully, then let’s jump right into each part.</p>
+<p>The problem is <a href="https://naclo.org/resources/problems/2025/N2025-O.pdf">2025 problem 0, “I speak, therefore I am”</a> by Angela Hou. Read through it carefully, then let’s jump right into each part.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="true" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -3295,7 +3295,6 @@ Spoiler: Explains the main idea of the problem
 
  ]]></description>
   <category>Linguistics</category>
-  <category>Random</category>
   <guid>https://vaishnavs.net/posts/SLIYS/</guid>
   <pubDate>Fri, 10 Jul 2026 07:00:00 GMT</pubDate>
 </item>
@@ -4235,6 +4234,7 @@ Multiplication ==&gt; 2["2"]
  ]]></description>
   <category>Linguistics</category>
   <category>Math</category>
+  <category>Computer Science</category>
   <guid>https://vaishnavs.net/posts/Syntax-Part-1/</guid>
   <pubDate>Wed, 10 Jun 2026 07:00:00 GMT</pubDate>
   <media:content url="https://vaishnavs.net/posts/Syntax-Part-1/caca.png" medium="image" type="image/png" height="90" width="144"/>
@@ -4273,6 +4273,7 @@ Multiplication ==&gt; 2["2"]
 
  ]]></description>
   <category>Math</category>
+  <category>Physics</category>
   <guid>https://vaishnavs.net/posts/Why-Orbits-Have-Equal-Area-In-Equal-Time/</guid>
   <pubDate>Mon, 08 Jun 2026 07:00:00 GMT</pubDate>
 </item>
@@ -4569,7 +4570,6 @@ Multiplication ==&gt; 2["2"]
 
  ]]></description>
   <category>Math</category>
-  <category>AI</category>
   <guid>https://vaishnavs.net/posts/Abstract-Derivatives-Part-2/</guid>
   <pubDate>Sun, 23 Nov 2025 08:00:00 GMT</pubDate>
   <media:content url="https://vaishnavs.net/posts/Abstract-Derivatives-Part-2/circular.png" medium="image" type="image/png" height="178" width="144"/>
@@ -4609,7 +4609,6 @@ Multiplication ==&gt; 2["2"]
 
  ]]></description>
   <category>Math</category>
-  <category>Random</category>
   <guid>https://vaishnavs.net/posts/Nice-puzzle-to-distract-my-ice-skating/</guid>
   <pubDate>Sat, 22 Nov 2025 08:00:00 GMT</pubDate>
   <media:content url="https://vaishnavs.net/posts/Nice-puzzle-to-distract-my-ice-skating/aops.jpg" medium="image" type="image/jpeg"/>
@@ -4876,6 +4875,7 @@ Cool fact to bore your friends with and be called a nerd!!!
  ]]></description>
   <category>Linguistics</category>
   <category>Biology</category>
+  <category>Physics</category>
   <guid>https://vaishnavs.net/posts/Phonetics/</guid>
   <pubDate>Sun, 14 Sep 2025 07:00:00 GMT</pubDate>
 </item>

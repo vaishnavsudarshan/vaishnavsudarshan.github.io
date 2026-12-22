@@ -38,6 +38,9 @@ format:
       - litera
       - brand
     css: styles.css
+    include-after-body:
+      - text: |
+          <script src="category-groups.js"></script>
     include-in-header:
       - text: |
           <script defer src="https://umami-production-36aa.up.railway.app/script.js" data-website-id="6558c60e-1ff1-49ad-bd30-bbf782d457c7"></script>

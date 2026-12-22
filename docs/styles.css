@@ -18,3 +18,22 @@ div {
 main#quarto-document-content { margin-top: 0.25rem; }
 
 .quarto-title-banner .title { font-size: 4rem; }
+
+/* Expandable category navigation */
+
+.quarto-listing-category details {
+  margin-top: 0.8rem;
+}
+
+.quarto-listing-category summary {
+  cursor: pointer;
+  color: var(--bs-secondary-color);
+  margin-bottom: 0.5rem;
+}
+
+.hidden-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-left: 1rem;
+}
